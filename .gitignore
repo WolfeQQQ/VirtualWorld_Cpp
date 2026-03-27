@@ -1,0 +1,10 @@
+sim
+*.out
+*.o
+
+comp 
+
+.idea/
+.vscode/
+
+.DS_Store
